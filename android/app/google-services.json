@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68493231603",
+    "project_id": "bookdoctoronline-ee87f",
+    "storage_bucket": "bookdoctoronline-ee87f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68493231603:android:a05db10477cde0277ebe86",
+        "android_client_info": {
+          "package_name": "com.bookdoctor.online"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcWmMBxap0nYNxlZioTG6uSBWFCP4qEd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
