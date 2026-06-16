@@ -23,7 +23,7 @@ class AppConstants {
   static const String stripePublishableKey = 'pk_test_YOUR_STRIPE_PUBLISHABLE_KEY';
   static const String stripeSecretKey = 'sk_test_YOUR_STRIPE_SECRET_KEY'; // For demo sandbox direct HTTP calls
   static const String agoraAppId = '31bcb3454d8a448c82a054b7d1428766';
-  static const String agoraTokenServerUrl = 'https://your-agora-token-server.example.com';
+  static const String agoraTokenServerUrl = 'https://bookdoctoronline.vercel.app';
 
   // Paymob Configuration (Pakistan)
   static const String paymobApiKey = 'YOUR_PAYMOB_API_KEY';
